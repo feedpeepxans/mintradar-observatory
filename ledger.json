@@ -1,7 +1,57 @@
 {
  "brand": "MintRadar",
- "chain_head": "d48461d41e2c21d5dd4ff5b254426a04fbbc381fc48e0efd3b945c5d70de3d89",
+ "chain_head": "125cb8c1b1ecc71045e321fc3ace55f18d2dacc01abf73280632240875eb7f99",
  "alerts": [
+  {
+   "alert_id": "A-#89",
+   "branch": "A",
+   "chain_ts_ms": 1795919452725,
+   "creator": "5ZuV8eqkvzYFVEKbLvGBdexL2tFv7E5BCd2HZpjqbdg",
+   "detect_latency_s": 22.9,
+   "features": {
+    "bundle_share": 0.2318,
+    "buy_sol_20s": 68.8059,
+    "distinct_buyers": 92,
+    "top_buyer_share": 0.0872
+   },
+   "filter_version": "v1.0",
+   "graduations": 24,
+   "median_peak_1h": 3.180746694530263,
+   "mint": "F2LsigxkgJunAHx6P7ihYz3JnaSPmsE7hYjytcegpump",
+   "n_priors": 126,
+   "name": "The First Gamble",
+   "posted_ms": 1795919475596,
+   "posted_utc": "2026-11-29T02:31:15.596000+00:00",
+   "prev_hash": "ce575527875d2ee1a2f481fd186db9b28a6573761a66880275c3b59cb833087e",
+   "seq": 89,
+   "symbol": "Apple",
+   "hash": "125cb8c1b1ecc71045e321fc3ace55f18d2dacc01abf73280632240875eb7f99"
+  },
+  {
+   "alert_id": "A-#88",
+   "branch": "A",
+   "chain_ts_ms": 1795919202469,
+   "creator": "5ZuV8eqkvzYFVEKbLvGBdexL2tFv7E5BCd2HZpjqbdg",
+   "detect_latency_s": 22.3,
+   "features": {
+    "bundle_share": 0.3257,
+    "buy_sol_20s": 81.2071,
+    "distinct_buyers": 97,
+    "top_buyer_share": 0.1946
+   },
+   "filter_version": "v1.0",
+   "graduations": 24,
+   "median_peak_1h": 3.180746694530263,
+   "mint": "acjxFakGYJ5pLz2Z2dwzLoKvGrsXsuY9zvngTwCpump",
+   "n_priors": 126,
+   "name": "Live",
+   "posted_ms": 1795919224801,
+   "posted_utc": "2026-11-29T02:27:04.801000+00:00",
+   "prev_hash": "d48461d41e2c21d5dd4ff5b254426a04fbbc381fc48e0efd3b945c5d70de3d89",
+   "seq": 88,
+   "symbol": "Live",
+   "hash": "ce575527875d2ee1a2f481fd186db9b28a6573761a66880275c3b59cb833087e"
+  },
   {
    "alert_id": "A-#87",
    "branch": "A",
