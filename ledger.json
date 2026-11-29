@@ -1,7 +1,32 @@
 {
  "brand": "MintRadar",
- "chain_head": "e0b339204b5c18f7efa2daa639bc78167c74d42d42ae2f0ee84e6977b9ac4fb2",
+ "chain_head": "13b0d0ea1b5dff84d5959a2ef5f52124ee07ed07f3c80786f31d1f49cf2d77ac",
  "alerts": [
+  {
+   "alert_id": "A-#92",
+   "branch": "A",
+   "chain_ts_ms": 1795930627655,
+   "creator": "AoGefnxF5CbZvbd2cvxv4Ex1E5j86dqEjehazRuMcMFe",
+   "detect_latency_s": 22.5,
+   "features": {
+    "bundle_share": 0.2362,
+    "buy_sol_20s": 75.1368,
+    "distinct_buyers": 111,
+    "top_buyer_share": 0.1065
+   },
+   "filter_version": "v1.0",
+   "graduations": 2,
+   "median_peak_1h": 2.3551320580611095,
+   "mint": "LPySN7oscZt1uGuHmJhQGnqwP7EvbEzWTi3KRf8juLP",
+   "n_priors": 15,
+   "name": "Liquid Pump",
+   "posted_ms": 1795930650126,
+   "posted_utc": "2026-11-29T05:37:30.126000+00:00",
+   "prev_hash": "e0b339204b5c18f7efa2daa639bc78167c74d42d42ae2f0ee84e6977b9ac4fb2",
+   "seq": 92,
+   "symbol": "LP",
+   "hash": "13b0d0ea1b5dff84d5959a2ef5f52124ee07ed07f3c80786f31d1f49cf2d77ac"
+  },
   {
    "alert_id": "A-#91",
    "branch": "A",
