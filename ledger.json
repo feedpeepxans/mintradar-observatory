@@ -1,7 +1,32 @@
 {
  "brand": "MintRadar",
- "chain_head": "f132602632aae1d505475fb552593dd30e1851833ff61b6bf0b1c20a26c03378",
+ "chain_head": "8e64a0da15aa05319a73fea42694bf8453f6fa79215ec9a1447fe1156a11cf69",
  "alerts": [
+  {
+   "alert_id": "A-#97",
+   "branch": "A",
+   "chain_ts_ms": 1795939297987,
+   "creator": "6PX4xuN4TLPCL2GqtUZf2Q6iTjwfGbc9vcK33sinN3wP",
+   "detect_latency_s": 21.1,
+   "features": {
+    "bundle_share": 0.0829,
+    "buy_sol_20s": 52.5052,
+    "distinct_buyers": 62,
+    "top_buyer_share": 0.0931
+   },
+   "filter_version": "v1.0",
+   "graduations": 4,
+   "median_peak_1h": 2.816327404391391,
+   "mint": "5bHpkBZ4eDtUTduvcaKvDzLgdR512AQbYWroaohhpump",
+   "n_priors": 41,
+   "name": "ape",
+   "posted_ms": 1795939319108,
+   "posted_utc": "2026-11-29T08:01:59.108000+00:00",
+   "prev_hash": "f132602632aae1d505475fb552593dd30e1851833ff61b6bf0b1c20a26c03378",
+   "seq": 97,
+   "symbol": "ape",
+   "hash": "8e64a0da15aa05319a73fea42694bf8453f6fa79215ec9a1447fe1156a11cf69"
+  },
   {
    "alert_id": "A-#96",
    "branch": "A",
