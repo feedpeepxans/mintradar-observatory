@@ -1,7 +1,32 @@
 {
  "brand": "MintRadar",
- "chain_head": "5493ec2f2efb35a47992b8434d6c693fe1ac0161489874674499f394a1d44c4a",
+ "chain_head": "8683fc81275aa5a2245a4d8511e6d774d15c7bdcdaa837f8f88b86fcb1224ce3",
  "alerts": [
+  {
+   "alert_id": "A-#86",
+   "branch": "A",
+   "chain_ts_ms": 1795913144121,
+   "creator": "5ZuV8eqkvzYFVEKbLvGBdexL2tFv7E5BCd2HZpjqbdg",
+   "detect_latency_s": 21.5,
+   "features": {
+    "bundle_share": 0.3635,
+    "buy_sol_20s": 82.5805,
+    "distinct_buyers": 128,
+    "top_buyer_share": 0.1816
+   },
+   "filter_version": "v1.0",
+   "graduations": 24,
+   "median_peak_1h": 3.180746694530263,
+   "mint": "8mVDZ4Y5RnZYfkqABqhkEMkjBs1719MGAFxrBcQ1pump",
+   "n_priors": 125,
+   "name": "SYBAU",
+   "posted_ms": 1795913165578,
+   "posted_utc": "2026-11-29T00:46:05.578000+00:00",
+   "prev_hash": "5493ec2f2efb35a47992b8434d6c693fe1ac0161489874674499f394a1d44c4a",
+   "seq": 86,
+   "symbol": "SYBAU",
+   "hash": "8683fc81275aa5a2245a4d8511e6d774d15c7bdcdaa837f8f88b86fcb1224ce3"
+  },
   {
    "alert_id": "A-#85",
    "branch": "A",
