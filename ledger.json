@@ -1,7 +1,32 @@
 {
  "brand": "MintRadar",
- "chain_head": "9e3bfa492befe0073bc831be8b32645aa3d17c48f498a3b8812b2379fa78673f",
+ "chain_head": "f132602632aae1d505475fb552593dd30e1851833ff61b6bf0b1c20a26c03378",
  "alerts": [
+  {
+   "alert_id": "A-#96",
+   "branch": "A",
+   "chain_ts_ms": 1795938500557,
+   "creator": "6PX4xuN4TLPCL2GqtUZf2Q6iTjwfGbc9vcK33sinN3wP",
+   "detect_latency_s": 22.9,
+   "features": {
+    "bundle_share": 0.3812,
+    "buy_sol_20s": 23.448,
+    "distinct_buyers": 39,
+    "top_buyer_share": 0.1279
+   },
+   "filter_version": "v1.0",
+   "graduations": 4,
+   "median_peak_1h": 2.816327404391391,
+   "mint": "DFiVn2r7skZ8yB1rBGcn51GfjgkYEJa66n3sHfAbpump",
+   "n_priors": 36,
+   "name": "toilet paper",
+   "posted_ms": 1795938523454,
+   "posted_utc": "2026-11-29T07:48:43.454000+00:00",
+   "prev_hash": "9e3bfa492befe0073bc831be8b32645aa3d17c48f498a3b8812b2379fa78673f",
+   "seq": 96,
+   "symbol": "tp",
+   "hash": "f132602632aae1d505475fb552593dd30e1851833ff61b6bf0b1c20a26c03378"
+  },
   {
    "alert_id": "A-#95",
    "branch": "A",
