@@ -1,7 +1,32 @@
 {
  "brand": "MintRadar",
- "chain_head": "8683fc81275aa5a2245a4d8511e6d774d15c7bdcdaa837f8f88b86fcb1224ce3",
+ "chain_head": "d48461d41e2c21d5dd4ff5b254426a04fbbc381fc48e0efd3b945c5d70de3d89",
  "alerts": [
+  {
+   "alert_id": "A-#87",
+   "branch": "A",
+   "chain_ts_ms": 1795914329181,
+   "creator": "E4WuDtSt39GpUacPoFnaqU1jSni8LMG3nGt2mWL331NA",
+   "detect_latency_s": 37.9,
+   "features": {
+    "bundle_share": 0.3326,
+    "buy_sol_20s": 17.6197,
+    "distinct_buyers": 19,
+    "top_buyer_share": 0.1676
+   },
+   "filter_version": "v1.0",
+   "graduations": 1,
+   "median_peak_1h": 2.118207698423897,
+   "mint": "5CnGzrgqJoB5pghL6CLm94XedMqLvL8hdaqzrDTdpump",
+   "n_priors": 25,
+   "name": "Hussmas",
+   "posted_ms": 1795914367038,
+   "posted_utc": "2026-11-29T01:06:07.038000+00:00",
+   "prev_hash": "8683fc81275aa5a2245a4d8511e6d774d15c7bdcdaa837f8f88b86fcb1224ce3",
+   "seq": 87,
+   "symbol": "HUSSMAS",
+   "hash": "d48461d41e2c21d5dd4ff5b254426a04fbbc381fc48e0efd3b945c5d70de3d89"
+  },
   {
    "alert_id": "A-#86",
    "branch": "A",
