@@ -1,7 +1,32 @@
 {
  "brand": "MintRadar",
- "chain_head": "125cb8c1b1ecc71045e321fc3ace55f18d2dacc01abf73280632240875eb7f99",
+ "chain_head": "d7c8a390618366c7fc4cfe2783ff2d8bf7c62022737cb36a4631f86b879ff85b",
  "alerts": [
+  {
+   "alert_id": "A-#90",
+   "branch": "A",
+   "chain_ts_ms": 1795922955616,
+   "creator": "5ZuV8eqkvzYFVEKbLvGBdexL2tFv7E5BCd2HZpjqbdg",
+   "detect_latency_s": 21.8,
+   "features": {
+    "bundle_share": 0.3573,
+    "buy_sol_20s": 112.9513,
+    "distinct_buyers": 128,
+    "top_buyer_share": 0.0708
+   },
+   "filter_version": "v1.0",
+   "graduations": 24,
+   "median_peak_1h": 2.9680980698907122,
+   "mint": "58PSALqi8CfoBbMqcxcRi8CaRyvCxUrkUNjHWCRrpump",
+   "n_priors": 128,
+   "name": "Burn",
+   "posted_ms": 1795922977455,
+   "posted_utc": "2026-11-29T03:29:37.455000+00:00",
+   "prev_hash": "125cb8c1b1ecc71045e321fc3ace55f18d2dacc01abf73280632240875eb7f99",
+   "seq": 90,
+   "symbol": "Burn",
+   "hash": "d7c8a390618366c7fc4cfe2783ff2d8bf7c62022737cb36a4631f86b879ff85b"
+  },
   {
    "alert_id": "A-#89",
    "branch": "A",
