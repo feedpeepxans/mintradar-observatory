@@ -1,7 +1,32 @@
 {
  "brand": "MintRadar",
- "chain_head": "13b0d0ea1b5dff84d5959a2ef5f52124ee07ed07f3c80786f31d1f49cf2d77ac",
+ "chain_head": "ced8a1e94739f6d3e03811cc3225c024f92565b6c0a593fef7833f1ea52ee31d",
  "alerts": [
+  {
+   "alert_id": "A-#93",
+   "branch": "A",
+   "chain_ts_ms": 1795931284301,
+   "creator": "CzwWvTVn39dSd4LiVc6W9gZxgu36737M2fcX4EWhquh4",
+   "detect_latency_s": 33.1,
+   "features": {
+    "bundle_share": 0.2779,
+    "buy_sol_20s": 113.3212,
+    "distinct_buyers": 145,
+    "top_buyer_share": 0.0794
+   },
+   "filter_version": "v1.0",
+   "graduations": 5,
+   "median_peak_1h": 3.473293792802631,
+   "mint": "7nuYMte7H6htGEQ2KJ5M3gqBZGbMEJHxv2zY7hSkpump",
+   "n_priors": 20,
+   "name": "LOCK",
+   "posted_ms": 1795931317434,
+   "posted_utc": "2026-11-29T05:48:37.434000+00:00",
+   "prev_hash": "13b0d0ea1b5dff84d5959a2ef5f52124ee07ed07f3c80786f31d1f49cf2d77ac",
+   "seq": 93,
+   "symbol": "LOCK",
+   "hash": "ced8a1e94739f6d3e03811cc3225c024f92565b6c0a593fef7833f1ea52ee31d"
+  },
   {
    "alert_id": "A-#92",
    "branch": "A",
