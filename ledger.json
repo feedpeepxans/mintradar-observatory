@@ -1,7 +1,32 @@
 {
  "brand": "MintRadar",
- "chain_head": "ced8a1e94739f6d3e03811cc3225c024f92565b6c0a593fef7833f1ea52ee31d",
+ "chain_head": "06f1b0099ba0896d60f09d32a362bbb5959e915320de442e4dae7e874057338e",
  "alerts": [
+  {
+   "alert_id": "A-#94",
+   "branch": "A",
+   "chain_ts_ms": 1795935056356,
+   "creator": "6MAmqJ7aGtTReML2DezAzmRckQyFoGfKKf6gWVak7P2d",
+   "detect_latency_s": 249.8,
+   "features": {
+    "bundle_share": 0.2876,
+    "buy_sol_20s": 83.71,
+    "distinct_buyers": 114,
+    "top_buyer_share": 0.1792
+   },
+   "filter_version": "v1.0",
+   "graduations": 3,
+   "median_peak_1h": 6.128922538587215,
+   "mint": "E8Jg7mY7hupEe2cMQJz7T6rLN7vqS3ayzyWwwE7Spump",
+   "n_priors": 14,
+   "name": "OFFICIAL RUMP",
+   "posted_ms": 1795935306153,
+   "posted_utc": "2026-11-29T06:55:06.153000+00:00",
+   "prev_hash": "ced8a1e94739f6d3e03811cc3225c024f92565b6c0a593fef7833f1ea52ee31d",
+   "seq": 94,
+   "symbol": "RUMP",
+   "hash": "06f1b0099ba0896d60f09d32a362bbb5959e915320de442e4dae7e874057338e"
+  },
   {
    "alert_id": "A-#93",
    "branch": "A",
