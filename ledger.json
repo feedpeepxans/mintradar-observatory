@@ -1,7 +1,32 @@
 {
  "brand": "MintRadar",
- "chain_head": "06f1b0099ba0896d60f09d32a362bbb5959e915320de442e4dae7e874057338e",
+ "chain_head": "9e3bfa492befe0073bc831be8b32645aa3d17c48f498a3b8812b2379fa78673f",
  "alerts": [
+  {
+   "alert_id": "A-#95",
+   "branch": "A",
+   "chain_ts_ms": 1795937891062,
+   "creator": "6PX4xuN4TLPCL2GqtUZf2Q6iTjwfGbc9vcK33sinN3wP",
+   "detect_latency_s": 21.1,
+   "features": {
+    "bundle_share": 0.0825,
+    "buy_sol_20s": 30.2291,
+    "distinct_buyers": 40,
+    "top_buyer_share": 0.0825
+   },
+   "filter_version": "v1.0",
+   "graduations": 4,
+   "median_peak_1h": 2.816327404391391,
+   "mint": "53C3GeYhXZTdVpWWdnGyRgAufd3sADC6VWBqLdavpump",
+   "n_priors": 36,
+   "name": "Toycoin",
+   "posted_ms": 1795937912209,
+   "posted_utc": "2026-11-29T07:38:32.209000+00:00",
+   "prev_hash": "06f1b0099ba0896d60f09d32a362bbb5959e915320de442e4dae7e874057338e",
+   "seq": 95,
+   "symbol": "TOY",
+   "hash": "9e3bfa492befe0073bc831be8b32645aa3d17c48f498a3b8812b2379fa78673f"
+  },
   {
    "alert_id": "A-#94",
    "branch": "A",
