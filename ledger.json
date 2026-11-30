@@ -1,7 +1,32 @@
 {
  "brand": "MintRadar",
- "chain_head": "cbe3318297dd1617cb214ebec9ce7d1b71451ded40d10945ef19a613692aa102",
+ "chain_head": "5a024e2f48770a62a45c817070fe0a2f90513f5deb756f2726020dfac3db2718",
  "alerts": [
+  {
+   "alert_id": "A-#111",
+   "branch": "A",
+   "chain_ts_ms": 1796026113527,
+   "creator": "7x6AHogMm2SYoYmJwiRm691ro3eWTQoVz4taHK6Q19AR",
+   "detect_latency_s": 21.7,
+   "features": {
+    "bundle_share": 0.2662,
+    "buy_sol_20s": 33.5051,
+    "distinct_buyers": 34,
+    "top_buyer_share": 0.2388
+   },
+   "filter_version": "v1.0",
+   "graduations": 0,
+   "median_peak_1h": 2.2123574947405293,
+   "mint": "FUiHdnNJcqG5Q4teswe2hC1aTB9ybSqN8G4PFj9upump",
+   "n_priors": 28,
+   "name": "Pepe The Frog ",
+   "posted_ms": 1796026135221,
+   "posted_utc": "2026-11-30T08:08:55.221000+00:00",
+   "prev_hash": "cbe3318297dd1617cb214ebec9ce7d1b71451ded40d10945ef19a613692aa102",
+   "seq": 111,
+   "symbol": "PEPE",
+   "hash": "5a024e2f48770a62a45c817070fe0a2f90513f5deb756f2726020dfac3db2718"
+  },
   {
    "alert_id": "A-#110",
    "branch": "A",
