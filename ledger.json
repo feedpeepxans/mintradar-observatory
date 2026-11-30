@@ -1,7 +1,32 @@
 {
  "brand": "MintRadar",
- "chain_head": "eae1ec9539a7934c60aa85241f0ef786b6f677415431b259875af0e912668dd1",
+ "chain_head": "cbe3318297dd1617cb214ebec9ce7d1b71451ded40d10945ef19a613692aa102",
  "alerts": [
+  {
+   "alert_id": "A-#110",
+   "branch": "A",
+   "chain_ts_ms": 1796018659134,
+   "creator": "BK2ciybp5WEeWUpPzPACUDfwcNFHeDQSrQsdKyT3Wdkb",
+   "detect_latency_s": 21.9,
+   "features": {
+    "bundle_share": 0.3377,
+    "buy_sol_20s": 81.8208,
+    "distinct_buyers": 126,
+    "top_buyer_share": 0.0637
+   },
+   "filter_version": "v1.0",
+   "graduations": 1,
+   "median_peak_1h": 3.2664295788696047,
+   "mint": "JBYkC6kXYnyUQR2kJK5UjhyU5UexB9kzrbkDeY8tpump",
+   "n_priors": 9,
+   "name": "Givemas",
+   "posted_ms": 1796018681040,
+   "posted_utc": "2026-11-30T06:04:41.040000+00:00",
+   "prev_hash": "eae1ec9539a7934c60aa85241f0ef786b6f677415431b259875af0e912668dd1",
+   "seq": 110,
+   "symbol": "Givemas",
+   "hash": "cbe3318297dd1617cb214ebec9ce7d1b71451ded40d10945ef19a613692aa102"
+  },
   {
    "alert_id": "A-#109",
    "branch": "A",
