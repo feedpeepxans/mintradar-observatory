@@ -1,7 +1,32 @@
 {
  "brand": "MintRadar",
- "chain_head": "c765eabc2aadccca313681b66bc056908570eac7b05298bd98fdcb8a944c5466",
+ "chain_head": "022d19d36075a103059cec86f9edce60216d08cd16287c6b226bd32830ddddd6",
  "alerts": [
+  {
+   "alert_id": "A-#114",
+   "branch": "A",
+   "chain_ts_ms": 1796046360515,
+   "creator": "862TYSvRYoiHAK3F3WwTRYAfuGiQaGdxedN9AGvRGWo2",
+   "detect_latency_s": 22.1,
+   "features": {
+    "bundle_share": 0.177,
+    "buy_sol_20s": 86.2054,
+    "distinct_buyers": 140,
+    "top_buyer_share": 0.0696
+   },
+   "filter_version": "v1.0",
+   "graduations": 7,
+   "median_peak_1h": 2.2110570042389073,
+   "mint": "6FigcSZhV5S5i75V51d13DPnZsmzmLmDVHgzYu1Jpump",
+   "n_priors": 41,
+   "name": "Decembear",
+   "posted_ms": 1796046382612,
+   "posted_utc": "2026-11-30T13:46:22.612000+00:00",
+   "prev_hash": "c765eabc2aadccca313681b66bc056908570eac7b05298bd98fdcb8a944c5466",
+   "seq": 114,
+   "symbol": "Decembear",
+   "hash": "022d19d36075a103059cec86f9edce60216d08cd16287c6b226bd32830ddddd6"
+  },
   {
    "alert_id": "A-#113",
    "branch": "A",
