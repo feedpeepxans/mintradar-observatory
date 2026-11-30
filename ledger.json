@@ -1,7 +1,32 @@
 {
  "brand": "MintRadar",
- "chain_head": "f9ea407c948366d473b9b084f344bee45af48b3b5c2a200620c1d90459c9e999",
+ "chain_head": "c765eabc2aadccca313681b66bc056908570eac7b05298bd98fdcb8a944c5466",
  "alerts": [
+  {
+   "alert_id": "A-#113",
+   "branch": "A",
+   "chain_ts_ms": 1796045677612,
+   "creator": "5ZuV8eqkvzYFVEKbLvGBdexL2tFv7E5BCd2HZpjqbdg",
+   "detect_latency_s": 113.4,
+   "features": {
+    "bundle_share": 0.2734,
+    "buy_sol_20s": 56.8693,
+    "distinct_buyers": 92,
+    "top_buyer_share": 0.2638
+   },
+   "filter_version": "v1.0",
+   "graduations": 25,
+   "median_peak_1h": 2.927984984945921,
+   "mint": "8RL9LJHTtvtp2yruxxdBaVUfS5o6YynFY9QHQ1xPpump",
+   "n_priors": 133,
+   "name": "Green",
+   "posted_ms": 1796045791000,
+   "posted_utc": "2026-11-30T13:36:31+00:00",
+   "prev_hash": "f9ea407c948366d473b9b084f344bee45af48b3b5c2a200620c1d90459c9e999",
+   "seq": 113,
+   "symbol": "Green",
+   "hash": "c765eabc2aadccca313681b66bc056908570eac7b05298bd98fdcb8a944c5466"
+  },
   {
    "alert_id": "A-#112",
    "branch": "A",
