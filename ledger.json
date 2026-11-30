@@ -1,7 +1,57 @@
 {
  "brand": "MintRadar",
- "chain_head": "19e57e4a77a4df90a525af714f69cedb1454d2c0601f9c578c3494fa4730df22",
+ "chain_head": "eae1ec9539a7934c60aa85241f0ef786b6f677415431b259875af0e912668dd1",
  "alerts": [
+  {
+   "alert_id": "A-#109",
+   "branch": "A",
+   "chain_ts_ms": 1796016772849,
+   "creator": "CzwWvTVn39dSd4LiVc6W9gZxgu36737M2fcX4EWhquh4",
+   "detect_latency_s": 99.0,
+   "features": {
+    "bundle_share": 0.1731,
+    "buy_sol_20s": 105.1559,
+    "distinct_buyers": 148,
+    "top_buyer_share": 0.0856
+   },
+   "filter_version": "v1.0",
+   "graduations": 6,
+   "median_peak_1h": 4.378126507778852,
+   "mint": "THFVnzJP6SN7CPHoz1P4YwwiEoAVpPMz9yqjJLupump",
+   "n_priors": 23,
+   "name": "Social Media Coin",
+   "posted_ms": 1796016871869,
+   "posted_utc": "2026-11-30T05:34:31.869000+00:00",
+   "prev_hash": "86ded80220d00c5c69e2b14073f733b86f57a2c3ba0e1abc177d8da81f0edc40",
+   "seq": 109,
+   "symbol": "SOCIAL",
+   "hash": "eae1ec9539a7934c60aa85241f0ef786b6f677415431b259875af0e912668dd1"
+  },
+  {
+   "alert_id": "A-#108",
+   "branch": "A",
+   "chain_ts_ms": 1796016753010,
+   "creator": "8QnWt1Epy5ErL9xJbzbKAfhQCxxMsHZ8if35TfQp26BE",
+   "detect_latency_s": 117.3,
+   "features": {
+    "bundle_share": 0.3485,
+    "buy_sol_20s": 59.2938,
+    "distinct_buyers": 102,
+    "top_buyer_share": 0.1265
+   },
+   "filter_version": "v1.0",
+   "graduations": 2,
+   "median_peak_1h": 3.926770961170464,
+   "mint": "Acr3vAWdqoQTCJv5QrtfsopQTcD56rAhGaLcBEKrpump",
+   "n_priors": 11,
+   "name": "Justice for El Cejas",
+   "posted_ms": 1796016870266,
+   "posted_utc": "2026-11-30T05:34:30.266000+00:00",
+   "prev_hash": "19e57e4a77a4df90a525af714f69cedb1454d2c0601f9c578c3494fa4730df22",
+   "seq": 108,
+   "symbol": "CEJAS",
+   "hash": "86ded80220d00c5c69e2b14073f733b86f57a2c3ba0e1abc177d8da81f0edc40"
+  },
   {
    "alert_id": "A-#107",
    "branch": "A",
