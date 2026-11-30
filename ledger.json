@@ -1,7 +1,32 @@
 {
  "brand": "MintRadar",
- "chain_head": "89c583ede62b2fe6a66fa10e1e812758afc04b0bda749f6bff4688997f79354a",
+ "chain_head": "19e57e4a77a4df90a525af714f69cedb1454d2c0601f9c578c3494fa4730df22",
  "alerts": [
+  {
+   "alert_id": "A-#107",
+   "branch": "A",
+   "chain_ts_ms": 1796013809390,
+   "creator": "Hufy2kTe3sji5mbcttVhmkbWFyyKbHuHd9V8qQpWT4dw",
+   "detect_latency_s": 21.9,
+   "features": {
+    "bundle_share": 0.2402,
+    "buy_sol_20s": 140.4105,
+    "distinct_buyers": 146,
+    "top_buyer_share": 0.178
+   },
+   "filter_version": "v1.0",
+   "graduations": 7,
+   "median_peak_1h": 6.527666283399386,
+   "mint": "7jx6yAoM1EpShvFTeS6YsVAq9Myr3LWGapQERQgHpump",
+   "n_priors": 12,
+   "name": "Rubber Duck",
+   "posted_ms": 1796013831281,
+   "posted_utc": "2026-11-30T04:43:51.281000+00:00",
+   "prev_hash": "89c583ede62b2fe6a66fa10e1e812758afc04b0bda749f6bff4688997f79354a",
+   "seq": 107,
+   "symbol": "DUCK",
+   "hash": "19e57e4a77a4df90a525af714f69cedb1454d2c0601f9c578c3494fa4730df22"
+  },
   {
    "alert_id": "A-#106",
    "branch": "A",
