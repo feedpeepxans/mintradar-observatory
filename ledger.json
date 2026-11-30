@@ -1,7 +1,32 @@
 {
  "brand": "MintRadar",
- "chain_head": "91c993ef4f3cf7bbc904271370237d114ab316cd9e6bf51e04af88041519293a",
+ "chain_head": "a23fb8eea5d0f7734f8e30b4781be0948e765eea1ea0dbf41386a7e39d24859f",
  "alerts": [
+  {
+   "alert_id": "A-#100",
+   "branch": "A",
+   "chain_ts_ms": 1795997074296,
+   "creator": "DjM7Tu7whh6P3pGVBfDzwXAx2zaw51GJWrJE3PwtuN7s",
+   "detect_latency_s": 22.0,
+   "features": {
+    "bundle_share": 0.3198,
+    "buy_sol_20s": 48.5851,
+    "distinct_buyers": 58,
+    "top_buyer_share": 0.1235
+   },
+   "filter_version": "v1.0",
+   "graduations": 5,
+   "median_peak_1h": 2.2729486976315427,
+   "mint": "D5mRKnEnrp6uuC1rCZUfYWNfQsAJcXq5yzLMNDRPpump",
+   "n_priors": 50,
+   "name": "Xiao Bai",
+   "posted_ms": 1795997096309,
+   "posted_utc": "2026-11-30T00:04:56.309000+00:00",
+   "prev_hash": "91c993ef4f3cf7bbc904271370237d114ab316cd9e6bf51e04af88041519293a",
+   "seq": 100,
+   "symbol": "\u5c0f\u767d",
+   "hash": "a23fb8eea5d0f7734f8e30b4781be0948e765eea1ea0dbf41386a7e39d24859f"
+  },
   {
    "alert_id": "A-#99",
    "branch": "A",
