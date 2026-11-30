@@ -1,7 +1,32 @@
 {
  "brand": "MintRadar",
- "chain_head": "0801230fcef687b1640d1352f42ef7651315ef75ff4a974347935393a894054e",
+ "chain_head": "89c583ede62b2fe6a66fa10e1e812758afc04b0bda749f6bff4688997f79354a",
  "alerts": [
+  {
+   "alert_id": "A-#106",
+   "branch": "A",
+   "chain_ts_ms": 1796012475467,
+   "creator": "8QnWt1Epy5ErL9xJbzbKAfhQCxxMsHZ8if35TfQp26BE",
+   "detect_latency_s": 42.0,
+   "features": {
+    "bundle_share": 0.3117,
+    "buy_sol_20s": 64.2327,
+    "distinct_buyers": 72,
+    "top_buyer_share": 0.1557
+   },
+   "filter_version": "v1.0",
+   "graduations": 2,
+   "median_peak_1h": 3.926770961170464,
+   "mint": "S5jRUJpsDGbARmWD6A2HMTZRAzoWbKoqLbQ3nVApump",
+   "n_priors": 10,
+   "name": "\u4e8c\u5b9d",
+   "posted_ms": 1796012517474,
+   "posted_utc": "2026-11-30T04:21:57.474000+00:00",
+   "prev_hash": "0801230fcef687b1640d1352f42ef7651315ef75ff4a974347935393a894054e",
+   "seq": 106,
+   "symbol": "Erbao",
+   "hash": "89c583ede62b2fe6a66fa10e1e812758afc04b0bda749f6bff4688997f79354a"
+  },
   {
    "alert_id": "A-#105",
    "branch": "A",
