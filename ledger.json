@@ -1,7 +1,32 @@
 {
  "brand": "MintRadar",
- "chain_head": "d228f67afcfbff17d707714eb88c691f244055596d3f2245eedb9b982e2a0335",
+ "chain_head": "31909046c0368f2c736c5f3a9717b0ea024f8ed7224ac9fcd012c8329dc35c75",
  "alerts": [
+  {
+   "alert_id": "A-#127",
+   "branch": "A",
+   "chain_ts_ms": 1796127925292,
+   "creator": "Et1fXddAXcMPfhqNvXakqhnQt4nwNnMwicuh8zJG6wzv",
+   "detect_latency_s": 22.2,
+   "features": {
+    "bundle_share": 0.3591,
+    "buy_sol_20s": 53.5645,
+    "distinct_buyers": 92,
+    "top_buyer_share": 0.1494
+   },
+   "filter_version": "v1.0",
+   "graduations": 3,
+   "median_peak_1h": 3.7948437919705076,
+   "mint": "9d9kEFsXV4k7YN71w9WSyuQKVvb59voKb6KZZTMSCAuZ",
+   "n_priors": 27,
+   "name": "The Flippered Fugitiv\u0435",
+   "posted_ms": 1796127947499,
+   "posted_utc": "2026-12-01T12:25:47.499000+00:00",
+   "prev_hash": "d228f67afcfbff17d707714eb88c691f244055596d3f2245eedb9b982e2a0335",
+   "seq": 127,
+   "symbol": "FUGITIV\u0415",
+   "hash": "31909046c0368f2c736c5f3a9717b0ea024f8ed7224ac9fcd012c8329dc35c75"
+  },
   {
    "alert_id": "A-#126",
    "branch": "A",
