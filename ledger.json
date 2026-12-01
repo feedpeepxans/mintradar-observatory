@@ -1,7 +1,32 @@
 {
  "brand": "MintRadar",
- "chain_head": "f00f94fa13b12827b0f3f182ce236830be293ced21d15bdcd383b11462ae43a5",
+ "chain_head": "cc7e3ed6021fead30cdf598d0d0c01c0dc1ea240cc083a7668587c2607fd2b70",
  "alerts": [
+  {
+   "alert_id": "A-#123",
+   "branch": "A",
+   "chain_ts_ms": 1796103376129,
+   "creator": "5ZuV8eqkvzYFVEKbLvGBdexL2tFv7E5BCd2HZpjqbdg",
+   "detect_latency_s": 21.6,
+   "features": {
+    "bundle_share": 0.3872,
+    "buy_sol_20s": 47.6354,
+    "distinct_buyers": 70,
+    "top_buyer_share": 0.0831
+   },
+   "filter_version": "v1.0",
+   "graduations": 26,
+   "median_peak_1h": 2.882216161688178,
+   "mint": "8NJV8DizLxKhjbFqaYEDTXuHj28BZvWGYVCSrwJMpump",
+   "n_priors": 144,
+   "name": "The Elf On The Shelf",
+   "posted_ms": 1796103397735,
+   "posted_utc": "2026-12-01T05:36:37.735000+00:00",
+   "prev_hash": "f00f94fa13b12827b0f3f182ce236830be293ced21d15bdcd383b11462ae43a5",
+   "seq": 123,
+   "symbol": "ELF",
+   "hash": "cc7e3ed6021fead30cdf598d0d0c01c0dc1ea240cc083a7668587c2607fd2b70"
+  },
   {
    "alert_id": "A-#122",
    "branch": "A",
