@@ -1,7 +1,32 @@
 {
  "brand": "MintRadar",
- "chain_head": "5d86ac00b6b6c0d6fc484727b1293fd4bf7fde767de61f1111d63cafe8c42d24",
+ "chain_head": "260f35d443441a0472065672ef3824a7dbba19d644dd4e9d8ecfb4e3038f316c",
  "alerts": [
+  {
+   "alert_id": "A-#117",
+   "branch": "A",
+   "chain_ts_ms": 1796087307323,
+   "creator": "Et1fXddAXcMPfhqNvXakqhnQt4nwNnMwicuh8zJG6wzv",
+   "detect_latency_s": 49.5,
+   "features": {
+    "bundle_share": 0.3468,
+    "buy_sol_20s": 41.4053,
+    "distinct_buyers": 74,
+    "top_buyer_share": 0.1002
+   },
+   "filter_version": "v1.0",
+   "graduations": 3,
+   "median_peak_1h": 3.7948437919705076,
+   "mint": "DJHWUFV5tf89wWiMAxB7MJ7wHsHF1xVw79infKEpFAeD",
+   "n_priors": 24,
+   "name": "The Humanoid Robot",
+   "posted_ms": 1796087356803,
+   "posted_utc": "2026-12-01T01:09:16.803000+00:00",
+   "prev_hash": "5d86ac00b6b6c0d6fc484727b1293fd4bf7fde767de61f1111d63cafe8c42d24",
+   "seq": 117,
+   "symbol": "Cortex",
+   "hash": "260f35d443441a0472065672ef3824a7dbba19d644dd4e9d8ecfb4e3038f316c"
+  },
   {
    "alert_id": "A-#116",
    "branch": "A",
