@@ -1,7 +1,32 @@
 {
  "brand": "MintRadar",
- "chain_head": "3b3915f0d882fe99cc5f90f95f700407956590c85f065d97f9f54edc4485de90",
+ "chain_head": "d228f67afcfbff17d707714eb88c691f244055596d3f2245eedb9b982e2a0335",
  "alerts": [
+  {
+   "alert_id": "A-#126",
+   "branch": "A",
+   "chain_ts_ms": 1796118719867,
+   "creator": "862TYSvRYoiHAK3F3WwTRYAfuGiQaGdxedN9AGvRGWo2",
+   "detect_latency_s": 77.6,
+   "features": {
+    "bundle_share": 0.1243,
+    "buy_sol_20s": 100.5992,
+    "distinct_buyers": 143,
+    "top_buyer_share": 0.0895
+   },
+   "filter_version": "v1.0",
+   "graduations": 8,
+   "median_peak_1h": 2.1812704614726868,
+   "mint": "8PyhAGhAHteFapBDD5pLyhMXvmBjQEHaGCF434fhpump",
+   "n_priors": 43,
+   "name": "Mr Mochi",
+   "posted_ms": 1796118797501,
+   "posted_utc": "2026-12-01T09:53:17.501000+00:00",
+   "prev_hash": "3b3915f0d882fe99cc5f90f95f700407956590c85f065d97f9f54edc4485de90",
+   "seq": 126,
+   "symbol": "Mochi",
+   "hash": "d228f67afcfbff17d707714eb88c691f244055596d3f2245eedb9b982e2a0335"
+  },
   {
    "alert_id": "A-#125",
    "branch": "A",
