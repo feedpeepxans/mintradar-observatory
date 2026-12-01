@@ -1,7 +1,57 @@
 {
  "brand": "MintRadar",
- "chain_head": "022d19d36075a103059cec86f9edce60216d08cd16287c6b226bd32830ddddd6",
+ "chain_head": "5d86ac00b6b6c0d6fc484727b1293fd4bf7fde767de61f1111d63cafe8c42d24",
  "alerts": [
+  {
+   "alert_id": "A-#116",
+   "branch": "A",
+   "chain_ts_ms": 1796087071021,
+   "creator": "84kLjynrCipA4XCZs3qktYvtZQYFXbnLbadmQf8h5uEr",
+   "detect_latency_s": 36.8,
+   "features": {
+    "bundle_share": 0.245,
+    "buy_sol_20s": 78.3285,
+    "distinct_buyers": 112,
+    "top_buyer_share": 0.1021
+   },
+   "filter_version": "v1.0",
+   "graduations": 1,
+   "median_peak_1h": 3.4150416724743473,
+   "mint": "8hhGC26Jf8pumaesPUsjAo1bR5hEe4G9s69D3qf4pump",
+   "n_priors": 5,
+   "name": "ant",
+   "posted_ms": 1796087107850,
+   "posted_utc": "2026-12-01T01:05:07.850000+00:00",
+   "prev_hash": "ca67012027077cf83c564c99f7c0f7cf49f87dd78d306b2c4b7d11966ec62a43",
+   "seq": 116,
+   "symbol": "ANT",
+   "hash": "5d86ac00b6b6c0d6fc484727b1293fd4bf7fde767de61f1111d63cafe8c42d24"
+  },
+  {
+   "alert_id": "A-#115",
+   "branch": "A",
+   "chain_ts_ms": 1796086960683,
+   "creator": "A2ZZMvo9MntHWkYjwwbVGVMBJBkPxXMHNxTnn9SCn27i",
+   "detect_latency_s": 69.4,
+   "features": {
+    "bundle_share": 0.1531,
+    "buy_sol_20s": 64.4008,
+    "distinct_buyers": 93,
+    "top_buyer_share": 0.1043
+   },
+   "filter_version": "v1.0",
+   "graduations": 2,
+   "median_peak_1h": 2.4982507821250226,
+   "mint": "EXBrDR7TyYXeCpq7i4LKnAdd1yfMcVDs7fZfYLJepump",
+   "n_priors": 7,
+   "name": "buckme",
+   "posted_ms": 1796087030069,
+   "posted_utc": "2026-12-01T01:03:50.069000+00:00",
+   "prev_hash": "022d19d36075a103059cec86f9edce60216d08cd16287c6b226bd32830ddddd6",
+   "seq": 115,
+   "symbol": "buckme",
+   "hash": "ca67012027077cf83c564c99f7c0f7cf49f87dd78d306b2c4b7d11966ec62a43"
+  },
   {
    "alert_id": "A-#114",
    "branch": "A",
