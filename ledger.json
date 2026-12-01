@@ -1,7 +1,32 @@
 {
  "brand": "MintRadar",
- "chain_head": "4430a7d50ceda2229004dac146a40c73345ab4a018dfad6b2a266166afdc81a5",
+ "chain_head": "f00f94fa13b12827b0f3f182ce236830be293ced21d15bdcd383b11462ae43a5",
  "alerts": [
+  {
+   "alert_id": "A-#122",
+   "branch": "A",
+   "chain_ts_ms": 1796103134666,
+   "creator": "DjM7Tu7whh6P3pGVBfDzwXAx2zaw51GJWrJE3PwtuN7s",
+   "detect_latency_s": 21.3,
+   "features": {
+    "bundle_share": 0.175,
+    "buy_sol_20s": 78.9874,
+    "distinct_buyers": 100,
+    "top_buyer_share": 0.1266
+   },
+   "filter_version": "v1.0",
+   "graduations": 7,
+   "median_peak_1h": 2.2729486976315427,
+   "mint": "8obfkxTx2c8DxVCiqGaCHTMG623EV9pBzMvn6eftpump",
+   "n_priors": 55,
+   "name": "frinkcoin",
+   "posted_ms": 1796103156010,
+   "posted_utc": "2026-12-01T05:32:36.010000+00:00",
+   "prev_hash": "4430a7d50ceda2229004dac146a40c73345ab4a018dfad6b2a266166afdc81a5",
+   "seq": 122,
+   "symbol": "frinkcoin",
+   "hash": "f00f94fa13b12827b0f3f182ce236830be293ced21d15bdcd383b11462ae43a5"
+  },
   {
    "alert_id": "A-#121",
    "branch": "A",
