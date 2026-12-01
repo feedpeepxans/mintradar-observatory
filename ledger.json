@@ -1,7 +1,32 @@
 {
  "brand": "MintRadar",
- "chain_head": "31909046c0368f2c736c5f3a9717b0ea024f8ed7224ac9fcd012c8329dc35c75",
+ "chain_head": "cf0ef3554b0b89bfe395368398d44615b016e470fcda6c673a5602a2789af4ea",
  "alerts": [
+  {
+   "alert_id": "A-#128",
+   "branch": "A",
+   "chain_ts_ms": 1796131570162,
+   "creator": "DxQ1iNidsGap2kr14VdEzA8NheqXabfh6fRkvZQbnZVY",
+   "detect_latency_s": 21.3,
+   "features": {
+    "bundle_share": 0.1442,
+    "buy_sol_20s": 212.6125,
+    "distinct_buyers": 278,
+    "top_buyer_share": 0.0658
+   },
+   "filter_version": "v1.0",
+   "graduations": 6,
+   "median_peak_1h": 3.556907437339751,
+   "mint": "ELdqPyV3mvA1Qvii2PEbjMV7LtBSqmT7igRRYuF9pump",
+   "n_priors": 34,
+   "name": "Pepe",
+   "posted_ms": 1796131591459,
+   "posted_utc": "2026-12-01T13:26:31.459000+00:00",
+   "prev_hash": "31909046c0368f2c736c5f3a9717b0ea024f8ed7224ac9fcd012c8329dc35c75",
+   "seq": 128,
+   "symbol": "\ud398\ud398",
+   "hash": "cf0ef3554b0b89bfe395368398d44615b016e470fcda6c673a5602a2789af4ea"
+  },
   {
    "alert_id": "A-#127",
    "branch": "A",
