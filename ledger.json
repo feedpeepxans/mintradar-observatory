@@ -1,7 +1,32 @@
 {
  "brand": "MintRadar",
- "chain_head": "260f35d443441a0472065672ef3824a7dbba19d644dd4e9d8ecfb4e3038f316c",
+ "chain_head": "350371e0f5761f3ccbe7b4b0c508bca2d174cf0bc6389c30f57921695df77d28",
  "alerts": [
+  {
+   "alert_id": "A-#118",
+   "branch": "A",
+   "chain_ts_ms": 1796089141779,
+   "creator": "DjM7Tu7whh6P3pGVBfDzwXAx2zaw51GJWrJE3PwtuN7s",
+   "detect_latency_s": 26.0,
+   "features": {
+    "bundle_share": 0.2268,
+    "buy_sol_20s": 159.232,
+    "distinct_buyers": 170,
+    "top_buyer_share": 0.0628
+   },
+   "filter_version": "v1.0",
+   "graduations": 7,
+   "median_peak_1h": 2.358425804338899,
+   "mint": "3yFohwhRrufbRVPPbvkUQRZHA5vkfkdBKonUzh1Hpump",
+   "n_priors": 54,
+   "name": "ChillMooNutWifFart",
+   "posted_ms": 1796089167744,
+   "posted_utc": "2026-12-01T01:39:27.744000+00:00",
+   "prev_hash": "260f35d443441a0472065672ef3824a7dbba19d644dd4e9d8ecfb4e3038f316c",
+   "seq": 118,
+   "symbol": "PVE",
+   "hash": "350371e0f5761f3ccbe7b4b0c508bca2d174cf0bc6389c30f57921695df77d28"
+  },
   {
    "alert_id": "A-#117",
    "branch": "A",
