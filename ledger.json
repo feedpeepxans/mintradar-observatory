@@ -1,7 +1,32 @@
 {
  "brand": "MintRadar",
- "chain_head": "ef012632b8be0b0d25b1b13e438c0f96a5d1ab09a97866d9e0643bad4a68633d",
+ "chain_head": "4430a7d50ceda2229004dac146a40c73345ab4a018dfad6b2a266166afdc81a5",
  "alerts": [
+  {
+   "alert_id": "A-#121",
+   "branch": "A",
+   "chain_ts_ms": 1796101964055,
+   "creator": "5ZuV8eqkvzYFVEKbLvGBdexL2tFv7E5BCd2HZpjqbdg",
+   "detect_latency_s": 128.7,
+   "features": {
+    "bundle_share": 0.2262,
+    "buy_sol_20s": 91.3645,
+    "distinct_buyers": 94,
+    "top_buyer_share": 0.1729
+   },
+   "filter_version": "v1.0",
+   "graduations": 26,
+   "median_peak_1h": 2.882216161688178,
+   "mint": "HyTDJXKwxVrj1Um3uYcTuZ6nAkjwwxsjupGVttAgpump",
+   "n_priors": 143,
+   "name": "Nothing",
+   "posted_ms": 1796102092778,
+   "posted_utc": "2026-12-01T05:14:52.778000+00:00",
+   "prev_hash": "ef012632b8be0b0d25b1b13e438c0f96a5d1ab09a97866d9e0643bad4a68633d",
+   "seq": 121,
+   "symbol": "Nothing",
+   "hash": "4430a7d50ceda2229004dac146a40c73345ab4a018dfad6b2a266166afdc81a5"
+  },
   {
    "alert_id": "A-#120",
    "branch": "A",
